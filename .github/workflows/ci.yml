@@ -16,9 +16,7 @@ concurrency:
 jobs:
   bradipo:
     name: bradipo
-    # bradipo requires macOS 27, which GitHub hosts only on the Apple silicon
-    # xcode-27 image (a public preview, actions/runner-images#14404).
-    runs-on: xcode-27
+    runs-on: macos-26
     timeout-minutes: 15
     env:
       # Use the image's Homebrew as it is, because updating it is slow.

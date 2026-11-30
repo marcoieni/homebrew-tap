@@ -8,8 +8,7 @@ cask "bradipo" do
   homepage "https://github.com/marcoieni/bradipo"
 
   depends_on arch: :arm64
-  # bradipo needs macOS 27.2.1, but depends_on can only name major releases.
-  depends_on macos: :golden_gate
+  depends_on macos: :tahoe
 
   app "bradipo.app"
 
@@ -24,9 +23,7 @@ cask "bradipo" do
   zap trash: "~/Library/Preferences/com.marcoieni.bradipo.plist"
 
   caveats <<~EOS
-    bradipo requires macOS 27.2.1 or later.
-
-    It isn't notarized by Apple. This cask removes its quarantine, so macOS
+    bradipo isn't notarized by Apple. This cask removes its quarantine, so macOS
     opens it without Gatekeeper's check.
   EOS
 end

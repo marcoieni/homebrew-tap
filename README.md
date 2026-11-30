@@ -4,7 +4,7 @@ Homebrew casks for my apps.
 
 ## [bradipo](https://github.com/marcoieni/bradipo)
 
-A menu bar break reminder for macOS 27.2.1 or later.
+A menu bar break reminder for Apple silicon Macs running macOS 26 or later.
 
 ```sh
 brew install --cask marcoieni/tap/bradipo
