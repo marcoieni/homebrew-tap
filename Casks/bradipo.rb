@@ -1,6 +1,6 @@
 cask "bradipo" do
-  version "0.1.8"
-  sha256 "807e89826b14c626c663d55547bfa54f34bb58b2079c40e2f2bb8cfac6f76682"
+  version "0.1.9"
+  sha256 "8849368022deff202527b91cc0abe4481d36961937e9f4af8d88703ad8ada7b3"
 
   url "https://github.com/marcoieni/bradipo/releases/download/v#{version}/bradipo-#{version}.dmg"
   name "bradipo"
